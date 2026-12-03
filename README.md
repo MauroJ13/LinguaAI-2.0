@@ -207,3 +207,4 @@ api/                       optional serverless wrappers (untested)
 
 The same list is shown in the app under Settings → Services and credits, and every tutor
 message shows which model wrote it.
+# LinguaAI-2.0
