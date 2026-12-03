@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset=".5" stop-color="#5b7cff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="glowA" cx=".08" cy="0" r=".95"><stop offset="0" stop-color="#d4c8ff" stop-opacity=".5"/><stop offset=".6" stop-color="#a08bff" stop-opacity=".1"/><stop offset="1" stop-color="#a08bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB" cx="1" cy="1.02" r=".62"><stop offset="0" stop-color="#5ee7ff" stop-opacity=".45"/><stop offset="1" stop-color="#5ee7ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#1b1460" stop-opacity="0"/><stop offset="1" stop-color="#1b1460" stop-opacity=".26"/></linearGradient>
+  </defs>
+  <rect x="61.44" y="61.44" width="901.12" height="901.12" rx="202.75" fill="url(#base)"/>
+  <rect x="61.44" y="61.44" width="901.12" height="901.12" rx="202.75" fill="url(#glowA)"/>
+  <rect x="61.44" y="61.44" width="901.12" height="901.12" rx="202.75" fill="url(#glowB)"/>
+  <rect x="61.44" y="61.44" width="901.12" height="901.12" rx="202.75" fill="url(#depth)"/>
+  <g transform="translate(46.121 46.121) scale(28.3209)" ><path d="M9 11.5h14M9 16h9M9 20.5h5.5" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="23" cy="20.5" r="2.2" fill="#ffffff"/></g>
+</svg>
